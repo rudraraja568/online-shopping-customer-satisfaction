@@ -23,4 +23,6 @@ Excel (descriptive statistics, correlation, regression, ANOVA, dashboard) · RSt
 Only 20 respondents and convenience sampling, so results are indicative, not generalisable. Ordinal Likert data and many predictors for a small sample limit the regression.
 
 ## Files
-`report/` full report · `slides/` presentation · `data/survey_cleaned_anonymised.csv` coded responses (key in the report questionnaire)
+- `Customer_Satisfaction_Report.pdf` – full report
+- `Customer_Satisfaction_final_Project_Presentaion_BR.pptx` – presentation
+- `survey_cleaned_anonymised.csv` – coded survey responses (questionnaire in the report)
